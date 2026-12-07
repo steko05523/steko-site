@@ -7,7 +7,7 @@ const products = [
     { name: "Шаурма с фри средняя", price: 200, category: "Шаурма с фри" },
     { name: "Шаурма с фри большая", price: 250, category: "Шаурма с фри" },
 
-    { name: "Лилипутгер", price: 130, category: "Бургеры", image: "images/Лилип.png" },
+    { name: "Лилипутгер", price: 130, category: "Бургеры", image: "Лилип.png" },
     { name: "Чикен Бургер", price: 200, category: "Бургеры" },
     { name: "Биг Босс", price: 250, category: "Бургеры" },
     { name: "Огнестеко обычный", price: 240, category: "Бургеры" },
